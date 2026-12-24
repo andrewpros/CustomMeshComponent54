@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "{CCD49F5D-4A23-7431-AEB7-3F923721F051}",
+	"EngineAssociation": "5.8",
 	"Category": "",
 	"Description": "",
 	"Modules": [
@@ -24,4 +24,4 @@
 			"Enabled": true
 		}
 	]
-}
+}
